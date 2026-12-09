@@ -27,9 +27,9 @@ Allsono turns the phones and computers you already own into speakers that play i
 
 <table>
   <tr>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-1-dark.png"><img src="assets/allsono-1.png" alt="Turn your phones into speakers in every room" width="256"></picture></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-2-dark.png"><img src="assets/allsono-2.png" alt="Set every speaker's volume from your phone" width="256"></picture></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-3-dark.png"><img src="assets/allsono-3.png" alt="Every room plays in sync" width="256"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-1-dark.png"><img src="assets/allsono-1.png" alt="Turn your phones into speakers in every room" width="250"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-2-dark.png"><img src="assets/allsono-2.png" alt="Set every speaker's volume from your phone" width="250"></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/allsono-3-dark.png"><img src="assets/allsono-3.png" alt="Every room plays in sync" width="250"></picture></td>
   </tr>
 </table>
 
